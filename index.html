@@ -795,9 +795,9 @@
 
                 <div id="servicio-ingenieria" class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow md:col-span-2 lg:col-span-2 lg:row-span-2 min-h-[280px] md:min-h-[400px] scroll-reveal">
 
-                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/hero-installaciones.jpg">
+                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/servicios/climatizacion.webp">
 
-                        <source data-src="assets/video/ingenieria-261225.mp4" type="video/mp4">
+                        <source data-src="assets/servicios/climatizacion.mp4" type="video/mp4">
 
                     </video>
 
@@ -825,9 +825,9 @@
 
                 <div id="servicio-limpieza" class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.1s;">
 
-                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/limpieza-industrial.jpg">
+                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/servicios/presion.webp">
 
-                        <source data-src="assets/video/limpieza-261225.mp4" type="video/mp4">
+                        <source data-src="assets/servicios/presion.mp4" type="video/mp4">
 
                     </video>
 
@@ -855,9 +855,9 @@
 
                 <div id="servicio-mantenimiento" class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.2s;">
 
-                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/mantenimiento.jpg">
+                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/servicios/revision.webp">
 
-                        <source data-src="assets/video/mantenimiento-261225.mp4" type="video/mp4">
+                        <source data-src="assets/servicios/revision.mp4" type="video/mp4">
 
                     </video>
 
@@ -885,9 +885,9 @@
 
                 <div id="servicio-reformas" class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.3s;">
 
-                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/reformas-obra.jpg">
+                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/servicios/portales.webp">
 
-                        <source data-src="assets/video/reformas-261225.mp4" type="video/mp4">
+                        <source data-src="assets/servicios/portales.mp4" type="video/mp4">
 
                     </video>
 
@@ -915,9 +915,9 @@
 
                 <div id="servicio-interiorismo" class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.4s;">
 
-                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/desatascos.jpg">
+                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/servicios/interiorismo.webp">
 
-                        <source data-src="assets/video/desatascos-261225.mp4" type="video/mp4">
+                        <source data-src="assets/servicios/interiorismo.mp4" type="video/mp4">
 
                     </video>
 
@@ -945,9 +945,9 @@
 
                 <div id="servicio-eficiencia" class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.5s;">
 
-                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/hero-installaciones.jpg">
+                    <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/servicios/aislamiento.webp">
 
-                        <source data-src="assets/video/ingenieria-261225.mp4" type="video/mp4">
+                        <source data-src="assets/servicios/aislamiento.mp4" type="video/mp4">
 
                     </video>
 
@@ -1238,13 +1238,13 @@
 
             <div class="comparison-container touch-none scroll-reveal" id="comparisonSlider" role="slider" aria-label="Comparación antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
 
-                <div class="comparison-image before" style="background-image: url('assets/img/antes.jpg');">
+                <div class="comparison-image before" style="background-image: url('assets/servicios/local-antes.webp');">
 
                     <span class="absolute top-4 left-4 bg-black/70 text-white px-4 py-2 rounded-lg font-semibold text-sm">Antes</span>
 
                 </div>
 
-                <div class="comparison-image after" id="afterImage" style="background-image: url('assets/img/despues.jpg');">
+                <div class="comparison-image after" id="afterImage" style="background-image: url('assets/servicios/local-despues.webp');">
 
                     <span class="absolute top-4 right-4 bg-ga-green text-ga-black px-4 py-2 rounded-lg font-semibold text-sm">Después</span>
 
@@ -1961,15 +1961,7 @@
 
         const autoplayDuration = 5000;
 
-        const sliderPairs = [
-
-            { before: 'assets/img/antes.jpg', after: 'assets/img/despues.jpg' },
-
-            { before: 'assets/img/limpieza-industrial.jpg', after: 'assets/img/hero-installaciones.jpg' },
-
-            { before: 'assets/img/reformas-obra.jpg', after: 'assets/img/desatascos.jpg' }
-
-        ];
+        const sliderPairs = [{ before: "assets/servicios/local-antes.webp", after: "assets/servicios/local-despues.webp" }, { before: "assets/servicios/canalones-antes.svg", after: "assets/servicios/canalones-despues.svg" }, { before: "assets/servicios/vivienda-antes.svg", after: "assets/servicios/vivienda-despues.svg" }];
 
         let pairIndex = 0;
 
