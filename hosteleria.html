@@ -1,140 +1,435 @@
 <!DOCTYPE html>
 
 <html lang="es">
+
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="assets/icons/favicon.svg" rel="icon" type="image/svg+xml"/>
-<title>Servicios para bares y restaurantes en Valladolid | Green Axis</title>
-<meta content="Limpieza de campanas y conductos, revisión de la extracción y mantenimiento de locales de hostelería." name="description"/>
-<meta content="noindex,nofollow,noarchive" name="robots"/>
-<link href="https://greenaxis.es/hosteleria.html" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="Servicios para bares y restaurantes en Valladolid | Green Axis" property="og:title"/>
-<meta content="Limpieza de campanas y conductos, revisión de la extracción y mantenimiento de locales de hostelería." property="og:description"/>
-<meta content="https://greenaxis.es/hosteleria.html" property="og:url"/>
-<meta content="https://danicarro84.github.io/green-axis-previa/assets/media/hosteleria-hero.webp" property="og:image"/>
-<link href="assets/ga-261225.css" rel="stylesheet"/>
-<script src="assets/ga-261225.js"></script>
-<style>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+    <title>Green Axis Hostelería | Mantenimiento y Limpieza Técnica para Locales</title>
+
+    <meta name="description" content="Mantenimiento y limpieza técnica para hostelería en Valladolid: campanas, extracción, certificaciones, desatascos 24h, licencias y reformas sin parar tu negocio.">
+
+    <meta name="robots" content="noindex,nofollow,noarchive">
+
+    <link rel="canonical" href="https://greenaxis.es/hosteleria.html">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:title" content="Green Axis Hostelería | Que una inspección no pare tu cocina">
+
+    <meta property="og:description" content="Limpiezas certificadas y mantenimiento técnico en horario de cierre para evitar multas y no interrumpir tu facturación.">
+
+    <meta property="og:url" content="https://greenaxis.es/hosteleria.html">
+
+    <meta property="og:image" content="https://greenaxis.es/assets/img/hero-installaciones.jpg">
+
+
+
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;icon_names=email,engineering,phone&amp;display=block">
+
+    <script src="assets/ga-261225.js"></script>
+
+
+
+    
+
+
+
+    <style>
+
         body { font-family: "Inter", sans-serif; background-color: #09090b; }
+
         h1, h2, h3, h4, h5, h6 { font-family: "Space Grotesk", sans-serif; }
+
         .neon-shadow { filter: drop-shadow(0 0 8px rgba(13, 242, 128, 0.6)) drop-shadow(0 0 20px rgba(13, 242, 128, 0.3)); }
+
         .neon-glow { box-shadow: 0 0 20px rgba(13, 242, 128, 0.3), 0 0 40px rgba(13, 242, 128, 0.1); }
+
         .neon-border-glow:hover { box-shadow: 0 0 20px rgba(13, 242, 128, 0.5), inset 0 0 20px rgba(13, 242, 128, 0.1); }
+
         .gradient-radial { background: radial-gradient(ellipse at center, rgba(13, 242, 128, 0.15) 0%, rgba(13, 242, 128, 0.05) 40%, transparent 70%); }
+
         .glass-header { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+
         .scroll-reveal { opacity: 0; transform: translateY(24px); transition: all 0.8s ease-out; }
+
         .scroll-reveal.revealed { opacity: 1; transform: translateY(0); }
+
         .bento-card { transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+
         .bento-card:hover { transform: translateY(-4px); border-color: rgba(13, 242, 128, 0.55); }
+
         .bento-card:hover .video-overlay { background-color: rgba(0, 0, 0, 0.5); }
 
-        @media (min-width: 640px) { }
+        .comparison-container { position: relative; width: 100%; height: clamp(280px, 78vw, 440px); overflow: hidden; border-radius: 16px; border: 1px solid rgba(39, 39, 42, 0.9); background: #18181b; }
 
+        @media (min-width: 640px) { .comparison-container { height: 440px; } }
 
+        .comparison-image { position: absolute; inset: 0; width: 100%; height: 100%; background-size: cover; background-position: center; }
 
+        .comparison-image.before { z-index: 1; }
 
+        .comparison-image.after { z-index: 2; clip-path: inset(0 50% 0 0); }
+
+        .slider-handle { position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; background: #0df280; z-index: 3; transform: translateX(-50%); box-shadow: 0 0 10px rgba(13, 242, 128, 0.8); cursor: ew-resize; }
+
+        .slider-button { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 48px; height: 48px; border-radius: 9999px; background: #0df280; color: #09090b; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 20px rgba(13, 242, 128, 0.6); }
 
     </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Se puede trabajar fuera del horario de apertura?","acceptedAnswer":{"@type":"Answer","text":"Cuéntanos los horarios de cocina y de sala. Revisaremos el tiempo que requiere la intervención para acordar una franja."}},{"@type":"Question","name":"¿Qué fotos sirven para valorar la limpieza de la extracción?","acceptedAnswer":{"@type":"Answer","text":"Una vista de la campana y otra de los accesos visibles al conducto ayudan a estimar el alcance."}},{"@type":"Question","name":"¿Qué documentación puedo solicitar?","acceptedAnswer":{"@type":"Answer","text":"Indica si necesitas un parte de trabajo, fotografías o algún documento específico. Así se puede concretar su alcance antes de programar la visita."}},{"@type":"Question","name":"¿Podéis estudiar el consumo energético del local?","acceptedAnswer":{"@type":"Answer","text":"Sí. Revisamos los horarios y el uso de los equipos de cocina, ventilación y climatización."}}]},{"@type":"Service","name":"Servicios para bares y restaurantes","provider":{"@type":"LocalBusiness","@id":"https://greenaxis.es/#empresa","name":"Green Axis"}}]}</script>
+
+
+
+    <script type="application/ld+json">
+
+    {
+
+      "@context": "https://schema.org",
+
+      "@graph": [
+
+        {
+
+          "@type": "FAQPage",
+
+          "mainEntity": [
+
+            {
+
+              "@type": "Question",
+
+              "name": "¿Podéis hacer las limpiezas o mantenimiento sin cerrar el restaurante?",
+
+              "acceptedAnswer": {
+
+                "@type": "Answer",
+
+                "text": "Por supuesto. Entendemos que tu local no puede parar. Programamos las intervenciones técnicas y las limpiezas de extracción en tus horarios de cierre o de madrugada para que al día siguiente todo funcione al 100%."
+
+              }
+
+            },
+
+            {
+
+              "@type": "Question",
+
+              "name": "¿También os encargáis de la limpieza exterior del local?",
+
+              "acceptedAnswer": {
+
+                "@type": "Answer",
+
+                "text": "Sí. Realizamos limpieza a presión y desinfección de toldos, terrazas, fachadas y suelos exteriores para que la primera impresión de tu cliente sea impecable."
+
+              }
+
+            },
+
+            {
+
+              "@type": "Question",
+
+              "name": "¿Ofrecéis el servicio de recogida de aceite usado?",
+
+              "acceptedAnswer": {
+
+                "@type": "Answer",
+
+                "text": "Sí, dentro de nuestro plan integral para hostelería gestionamos la recogida de aceite usado, facilitándote el cumplimiento medioambiental sin tener que llamar a otra empresa extra."
+
+              }
+
+            },
+
+            {
+
+              "@type": "Question",
+
+              "name": "¿Me podéis ayudar a bajar la factura de la luz?",
+
+              "acceptedAnswer": {
+
+                "@type": "Answer",
+
+                "text": "Sí. Hacemos estudios de eficiencia energética del local, comparativas de facturas y ejecutamos mejoras en climatización e iluminación para reducir tus gastos fijos mensuales."
+
+              }
+
+            }
+
+          ]
+
+        },
+
+        {
+
+          "@type": "Service",
+
+          "name": "Mantenimiento y Limpieza Técnica para Hostelería",
+
+          "provider": {
+
+            "@type": "Organization",
+
+            "name": "Green Axis",
+
+            "url": "https://greenaxis.es"
+
+          }
+
+        }
+
+      ]
+
+    }
+
+    </script>
+
 <style>@media (prefers-reduced-motion: reduce){.scroll-reveal{opacity:1!important;transform:none!important;transition:none!important}}</style>
-<link href="assets/visual.css" rel="stylesheet"/>
-<link href="assets/comparador.css" rel="stylesheet"/><link href="assets/fuentes.css" rel="stylesheet"/><link href="assets/ajustes.css?v=2" rel="stylesheet"/></head>
-<body class="bg-ga-black text-white antialiased overflow-x-hidden" id="top">
-<header class="ga-header">
-<div class="ga-header-inner">
-<a aria-label="Green Axis, inicio" class="ga-brand" href="index.html"><svg class="neon-shadow transition-transform duration-300 group-hover:scale-110" fill="none" height="40" viewbox="0 0 40 40" width="40" xmlns="http://www.w3.org/2000/svg">
-<line stroke="#0df280" stroke-linecap="round" stroke-width="4" x1="8" x2="32" y1="8" y2="32"></line>
-<line opacity="0.6" stroke="#0df280" stroke-linecap="round" stroke-width="4" x1="32" x2="8" y1="8" y2="32"></line>
-</svg><span><strong>GREEN AXIS</strong><small>INGENIERÍA · MANTENIMIENTO</small></span></a>
-<nav aria-label="Navegación principal" class="ga-nav"><a class="ga-nav-link" href="index.html">Inicio</a><a class="ga-nav-link" href="comunidades.html">Comunidades</a><a class="ga-nav-link" href="unifamiliares.html">Viviendas</a><a aria-current="page" class="ga-nav-link" href="hosteleria.html">Hostelería</a><a class="ga-nav-link" href="industria.html">Industria</a></nav>
-<div class="ga-header-actions"><a aria-label="Llamar a Green Axis: 633 577 208" class="ga-phone" href="tel:+34633577208"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6.6 3.8 9 3.2l2 4.7-1.6 1.6a15 15 0 0 0 5.1 5.1l1.6-1.6 4.7 2-.6 2.4a2 2 0 0 1-2.2 1.5A16.9 16.9 0 0 1 4.9 6a2 2 0 0 1 1.7-2.2Z"></path></svg><span>633 577 208</span></a>
-<button aria-controls="ga-mobile-menu" aria-expanded="false" aria-label="Abrir menú" class="ga-menu-button" type="button"><span></span><span></span></button></div>
-</div>
-<nav aria-label="Navegación móvil" class="ga-mobile-menu" hidden="" id="ga-mobile-menu"><a class="ga-mobile-link" href="index.html">Inicio</a><a class="ga-mobile-link" href="comunidades.html">Comunidades</a><a class="ga-mobile-link" href="unifamiliares.html">Viviendas</a><a aria-current="page" class="ga-mobile-link" href="hosteleria.html">Hostelería</a><a class="ga-mobile-link" href="industria.html">Industria</a><a class="ga-mobile-call" href="tel:+34633577208">Llamar · 633 577 208</a></nav>
-</header>
-<main>
-<section aria-labelledby="ga-hero-title" class="ga-hero">
-<img alt="" class="ga-hero-image" fetchpriority="high" height="630" src="assets/media/hosteleria-hero.webp" width="840"/>
-<div aria-hidden="true" class="ga-hero-shade"></div>
-<div class="ga-hero-content"><p class="ga-kicker"><span></span> VALLADOLID · GREEN AXIS</p>
-<h1 id="ga-hero-title">Tu cocina,<br/><span>a punto</span></h1>
-<p class="ga-description">Limpieza de campanas y conductos, revisión de la extracción y mantenimiento de locales de hostelería.</p>
-<div class="ga-hero-actions"><a class="ga-cta" href="https://wa.me/34633577208?text=Hola%2C%20necesitaba%20informaci%C3%B3n%20acerca%20de%20los%20servicios%20para%20hosteler%C3%ADa.">Escríbenos por WhatsApp  ↗</a><a class="ga-secondary" href="#servicios">Ver servicios <span aria-hidden="true">↓</span></a></div>
-</div>
-<div aria-label="Sectores" class="ga-sector-band"><a href="comunidades.html">Comunidades<span aria-hidden="true"> ↗</span></a><a href="unifamiliares.html">Viviendas<span aria-hidden="true"> ↗</span></a><a href="hosteleria.html">Hostelería<span aria-hidden="true"> ↗</span></a><a href="industria.html">Industria<span aria-hidden="true"> ↗</span></a></div>
-</section>
-<section class="py-20 sm:py-28 relative" id="servicios">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-10 mb-14 sm:mb-16">
-<div class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc/80 p-5 sm:p-6">
-<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 sm:gap-5">
-<div>
-<p class="font-space text-lg sm:text-xl font-semibold text-white">¿Qué necesitas resolver?</p>
-<p class="text-sm sm:text-base text-gray-400">Elige un motivo para abrir la consulta en WhatsApp.</p>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full lg:w-auto">
-<a class="inline-flex items-center justify-center rounded-lg border border-ga-green/40 bg-ga-green/15 text-ga-green px-4 py-3 text-sm font-semibold transition-all duration-300 hover:bg-ga-green hover:text-ga-black" href="https://wa.me/34633577208?text=Hola%2C%20os%20escribo%20por%20mi%20local%20de%20hosteler%C3%ADa.%20Motivo%20de%20la%20consulta%3A%20urgencia%20cocina." rel="noopener noreferrer" target="_blank">Urgencia cocina</a>
-<a class="inline-flex items-center justify-center rounded-lg border border-ga-green/40 bg-ga-green/15 text-ga-green px-4 py-3 text-sm font-semibold transition-all duration-300 hover:bg-ga-green hover:text-ga-black" href="https://wa.me/34633577208?text=Hola%2C%20os%20escribo%20por%20mi%20local%20de%20hosteler%C3%ADa.%20Motivo%20de%20la%20consulta%3A%20limpieza%20de%20campanas." rel="noopener noreferrer" target="_blank">Limpieza de campanas</a>
-<a class="inline-flex items-center justify-center rounded-lg border border-ga-green/40 bg-ga-green/15 text-ga-green px-4 py-3 text-sm font-semibold transition-all duration-300 hover:bg-ga-green hover:text-ga-black" href="https://wa.me/34633577208?text=Hola%2C%20os%20escribo%20por%20mi%20local%20de%20hosteler%C3%ADa.%20Motivo%20de%20la%20consulta%3A%20licencias%20y%20proyecto." rel="noopener noreferrer" target="_blank">Licencias y proyecto</a>
-</div>
-</div>
-</div>
-<div class="scroll-reveal grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4 mt-4" style="transition-delay:0.06s;">
-<div class="rounded-xl border border-ga-border bg-ga-zinc px-4 py-4 text-center"><p class="text-xs uppercase tracking-wide text-gray-400 mb-1">Limpieza extracción</p><p class="font-space text-lg font-bold text-white">Desde 290 €</p><p class="text-xs text-gray-400 mt-1">Campana, filtros y tramos críticos</p></div>
-<div class="rounded-xl border border-ga-border bg-ga-zinc px-4 py-4 text-center"><p class="text-xs uppercase tracking-wide text-gray-400 mb-1">Desatasco urgente</p><p class="font-space text-lg font-bold text-white">Desde 180 €</p><p class="text-xs text-gray-400 mt-1">Según disponibilidad</p></div>
-<div class="rounded-xl border border-ga-border bg-ga-zinc px-4 py-4 text-center"><p class="text-xs uppercase tracking-wide text-gray-400 mb-1">Proyecto y licencias</p><p class="font-space text-lg font-bold text-white">Desde 490 €</p><p class="text-xs text-gray-400 mt-1">Documentación técnica y legalización</p></div>
-</div>
-</div>
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-14 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Servicios para bares y <span class="text-ga-green">restaurantes</span></h2></div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-<article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow md:col-span-2 lg:col-span-2 lg:row-span-2 min-h-[280px] md:min-h-[420px] scroll-reveal" id="servicio-1">
-<video aria-hidden="true" class="absolute inset-0 w-full h-full object-cover video-bg" loop="" muted="" playsinline="" poster="assets/media/23.webp?v=2" preload="none"><source data-src="assets/media/23.mp4?v=2" type="video/mp4"/></video>
-<div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div>
-<div class="relative z-10 h-full flex flex-col justify-end p-6 sm:p-8 items-center text-center md:items-start md:text-left"><h3 class="text-2xl sm:text-3xl font-bold mb-2">Campanas y filtros</h3><p class="text-gray-300 max-w-2xl">Desengrasamos las superficies de extracción y revisamos los puntos de acceso al conducto.</p></div>
-</article>
-<article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" id="servicio-2" style="transition-delay: 0.08s;"><video aria-hidden="true" class="absolute inset-0 w-full h-full object-cover video-bg" loop="" muted="" playsinline="" poster="assets/media/21.webp?v=2" preload="none"><source data-src="assets/media/21.mp4?v=2" type="video/mp4"/></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><h3 class="text-xl font-bold mb-1">Salida de humos</h3><p class="text-gray-300 text-sm">Comprobamos el recorrido del aire y localizamos posibles fugas con pruebas de humo.</p></div></article>
-<article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" id="servicio-3" style="transition-delay: 0.16s;"><video aria-hidden="true" class="absolute inset-0 w-full h-full object-cover video-bg" loop="" muted="" playsinline="" poster="assets/media/25.webp" preload="none"><source data-src="assets/media/25.mp4" type="video/mp4"/></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><h3 class="text-xl font-bold mb-1">Separadores de grasas</h3><p class="text-gray-300 text-sm">Planificamos el vaciado y la limpieza según el volumen de trabajo de la cocina.</p></div></article>
-<article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" id="servicio-4" style="transition-delay: 0.24s;"><video aria-hidden="true" class="absolute inset-0 w-full h-full object-cover video-bg" loop="" muted="" playsinline="" poster="assets/media/13.webp" preload="none"><source data-src="assets/media/13.mp4" type="video/mp4"/></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><h3 class="text-xl font-bold mb-1">Desagües de cocina</h3><p class="text-gray-300 text-sm">Revisamos sumideros y arquetas cuando el agua drena despacio o aparecen olores.</p></div></article>
-<article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" id="servicio-5" style="transition-delay: 0.32s;"><video aria-hidden="true" class="absolute inset-0 w-full h-full object-cover video-bg" loop="" muted="" playsinline="" poster="assets/media/24.webp" preload="none"><source data-src="assets/media/24.mp4" type="video/mp4"/></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><h3 class="text-xl font-bold mb-1">Proyectos de apertura</h3><p class="text-gray-300 text-sm">Revisamos los planos y la documentación técnica necesaria para abrir o reformar el local.</p></div></article>
-<article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" id="servicio-6" style="transition-delay: 0.40s;"><video aria-hidden="true" class="absolute inset-0 w-full h-full object-cover video-bg" loop="" muted="" playsinline="" poster="assets/media/22.webp" preload="none"><source data-src="assets/media/22.mp4" type="video/mp4"/></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><h3 class="text-xl font-bold mb-1">Distribución del local</h3><p class="text-gray-300 text-sm">Organizamos los recorridos entre cocina, barra y sala para facilitar el servicio.</p></div></article>
-</div>
-</div>
-</section>
-<section class="py-20 sm:py-24 bg-ga-zinc/30" id="partners"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-10 sm:mb-12 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Empresas <span class="text-ga-green">colaboradoras</span></h2><p class="text-gray-400 text-lg max-w-3xl mx-auto">Según el trabajo, coordinamos a especialistas en ingeniería, construcción, limpieza y energía.</p></div><div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6"><a aria-label="Mediterranean Fusion" class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" href="https://mf3.es/proyectos/" rel="noopener noreferrer" target="_blank" title="Mediterranean Fusion">
-<picture class="w-full h-full flex items-center justify-center">
-<source srcset="assets/icons/partners/mediterranean-fusion.webp" type="image/webp"/>
-<img alt="Mediterranean Fusion" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" decoding="async" loading="lazy" src="assets/icons/partners/mediterranean-fusion.png"/>
-</picture>
-</a><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.05s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/green-oil.webp" type="image/webp"/><img alt="Green Oil" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" decoding="async" loading="lazy" src="assets/icons/partners/green-oil.png"/></picture></div><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.1s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/green-path.webp" type="image/webp"/><img alt="Green Path" class="max-h-[86px] sm:max-h-[96px] lg:max-h-[104px] w-auto max-w-[92%] object-contain object-center" decoding="async" loading="lazy" src="assets/icons/partners/green-path.png"/></picture></div><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.15s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/oenergy.webp" type="image/webp"/><img alt="Oenergy" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" decoding="async" loading="lazy" src="assets/icons/partners/oenergy.png"/></picture></div><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.2s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/ecosystem-xxi.webp" type="image/webp"/><img alt="Eco System XXI" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" decoding="async" loading="lazy" src="assets/icons/partners/ecosystem-xxi.png"/></picture></div></div></div></section>
-<section class="py-20 sm:py-24" id="proceso"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12 sm:mb-14 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold">Cómo <span class="text-ga-green">trabajamos</span></h2></div><div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6"><article class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc p-7 sm:p-8 text-center md:text-left"><div class="w-14 h-14 rounded-xl bg-ga-green/15 border border-ga-green/30 flex items-center justify-center mx-auto md:mx-0 mb-5"><i class="w-7 h-7 text-ga-green" data-lucide="phone-call"></i></div><h3 class="font-space text-xl font-bold mb-3">1. Primera consulta</h3><p class="text-gray-300 leading-relaxed">Cuéntanos dónde está el problema y desde cuándo lo has observado. Una foto ayuda a decidir si hace falta una visita.</p></article><article class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc p-7 sm:p-8 text-center md:text-left" style="transition-delay:0.08s;"><div class="w-14 h-14 rounded-xl bg-ga-green/15 border border-ga-green/30 flex items-center justify-center mx-auto md:mx-0 mb-5"><i class="w-7 h-7 text-ga-green" data-lucide="wrench"></i></div><h3 class="font-space text-xl font-bold mb-3">2. Propuesta de trabajo</h3><p class="text-gray-300 leading-relaxed">Concretamos qué hay que hacer, qué profesionales intervienen y cuándo se puede acceder a la zona.</p></article><article class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc p-7 sm:p-8 text-center md:text-left" style="transition-delay:0.16s;"><div class="w-14 h-14 rounded-xl bg-ga-green/15 border border-ga-green/30 flex items-center justify-center mx-auto md:mx-0 mb-5"><i class="w-7 h-7 text-ga-green" data-lucide="file-check"></i></div><h3 class="font-space text-xl font-bold mb-3">3. Revisión final</h3><p class="text-gray-300 leading-relaxed">Repasamos contigo el trabajo realizado y te entregamos la documentación acordada.</p></article></div><div class="mt-10 text-center scroll-reveal"><a class="inline-flex items-center gap-2 bg-ga-green text-ga-black px-7 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 neon-glow" href="https://wa.me/34633577208?text=Hola%2C%20necesitaba%20informaci%C3%B3n%20acerca%20de%20los%20servicios%20para%20hosteler%C3%ADa." rel="noopener noreferrer" target="_blank"><i class="w-5 h-5" data-lucide="phone"></i><span>Consultar disponibilidad</span></a></div></div></section>
-<section class="visual-cases" id="informe"><h2>Campana extractora · Antes y después</h2><p>Desliza la línea para comparar las imágenes. Son ejemplos ilustrativos de cada intervención.</p><div aria-label="Comparar antes y después" aria-valuemax="100" aria-valuemin="0" aria-valuenow="50" class="comparison-container" id="comparisonSlider" role="slider" tabindex="0"><img alt="Campana extractora antes" class="comparison-before" decoding="async" loading="lazy" src="assets/media/par-9.webp"/><img alt="Campana extractora después" class="comparison-after" decoding="async" id="afterImage" loading="lazy" src="assets/media/par-10.webp"/><span class="tag before-tag">Antes</span><span class="tag after-tag">Después</span><span aria-hidden="true" class="slider-handle" id="sliderHandle"></span></div><button class="expand-photo" type="button">Ampliar imágenes</button><dialog class="photo-dialog"><button data-side="before" type="button">Antes</button><button data-side="after" type="button">Después</button><button class="close-photo" type="button">Cerrar</button><img alt="Foto ampliada"/></dialog></section>
-<section class="py-20 sm:py-28 bg-ga-zinc/30" id="faq"><div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-10 sm:mb-12 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold">Preguntas <span class="text-ga-green">frecuentes</span></h2></div><div class="space-y-4"><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿Se puede trabajar fuera del horario de apertura?</span><i class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180" data-lucide="chevron-down"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Cuéntanos los horarios de cocina y de sala. Revisaremos el tiempo que requiere la intervención para acordar una franja.</p></details><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300" style="transition-delay:0.08s;"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿Qué fotos sirven para valorar la limpieza de la extracción?</span><i class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180" data-lucide="chevron-down"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Una vista de la campana y otra de los accesos visibles al conducto ayudan a estimar el alcance.</p></details><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300" style="transition-delay:0.16s;"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿Qué documentación puedo solicitar?</span><i class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180" data-lucide="chevron-down"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Indica si necesitas un parte de trabajo, fotografías o algún documento específico. Así se puede concretar su alcance antes de programar la visita.</p></details><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300" style="transition-delay:0.24s;"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿Podéis estudiar el consumo energético del local?</span><i class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180" data-lucide="chevron-down"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Sí. Revisamos los horarios y el uso de los equipos de cocina, ventilación y climatización.</p></details></div></div></section>
-</main>
-<footer class="bg-ga-black border-t border-ga-border/50 py-16">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12 text-center md:text-left">
-<div class="lg:col-span-1">
-<a aria-label="Volver a inicio" class="flex items-center justify-center md:justify-start gap-3 mb-4" href="index.html"><svg class="neon-shadow" fill="none" height="32" viewbox="0 0 40 40" width="32" xmlns="http://www.w3.org/2000/svg"><line stroke="#0df280" stroke-linecap="round" stroke-width="4" x1="8" x2="32" y1="8" y2="32"></line><line opacity="0.6" stroke="#0df280" stroke-linecap="round" stroke-width="4" x1="32" x2="8" y1="8" y2="32"></line></svg><span class="font-space text-lg font-bold"><span class="text-white">GREEN</span><span class="text-ga-green">AXIS</span></span></a>
-<p class="text-gray-400 text-sm mb-4">Ingeniería, instalaciones y servicios técnicos integrales en Valladolid y provincia.</p>
-<div class="flex justify-center md:justify-start gap-4"></div>
-</div>
-<div><h3 class="font-space font-semibold text-white mb-4">Servicios</h3><ul class="space-y-2 text-sm text-gray-400"><li><a class="hover:text-ga-green transition-colors" href="#servicio-1">Campanas y filtros</a></li><li><a class="hover:text-ga-green transition-colors" href="#servicio-2">Salida de humos</a></li><li><a class="hover:text-ga-green transition-colors" href="#servicio-3">Separadores de grasas</a></li><li><a class="hover:text-ga-green transition-colors" href="#servicio-4">Desagües de cocina</a></li><li><a class="hover:text-ga-green transition-colors" href="#servicio-5">Proyectos de apertura</a></li><li><a class="hover:text-ga-green transition-colors" href="#servicio-6">Distribución del local</a></li></ul></div>
-<div><h3 class="font-space font-semibold text-white mb-4">Sectores</h3><ul class="space-y-2 text-sm text-gray-400"><li><a class="hover:text-ga-green transition-colors" href="comunidades.html">Comunidades</a></li><li><a class="hover:text-ga-green transition-colors" href="unifamiliares.html">Viviendas Unifamiliares</a></li><li><a class="hover:text-ga-green transition-colors" href="hosteleria.html">Hostelería y Retail</a></li><li><a class="hover:text-ga-green transition-colors" href="industria.html">Industria</a></li></ul></div>
-<div><h3 class="font-space font-semibold text-white mb-4">Contacto</h3><ul class="space-y-3 text-sm text-gray-400"><li class="flex items-start justify-center md:justify-start gap-3 text-left"><i class="w-5 h-5 text-ga-green flex-shrink-0 mt-0.5" data-lucide="map-pin"></i><span>Plaza Martí y Monsó nº1 Bajo<br/>47001 Valladolid</span></li><li class="flex items-center justify-center md:justify-start gap-3"><i class="w-5 h-5 text-ga-green flex-shrink-0" data-lucide="phone"></i><a class="hover:text-ga-green transition-colors" href="tel:+34633577208">633 577 208</a></li><li class="flex items-center justify-center md:justify-start gap-3"><i class="w-5 h-5 text-ga-green flex-shrink-0" data-lucide="mail"></i><a class="hover:text-ga-green transition-colors" href="mailto:hosteleria@greenaxis.es">hosteleria@greenaxis.es</a></li></ul></div>
-</div>
-<div class="border-t border-ga-border/50 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="text-gray-400 text-xs">© 2026 <span class="text-white">GREEN</span><span class="text-ga-green">AXIS</span>. Todos los derechos reservados.</p><div class="flex gap-6 text-xs text-gray-400"><a class="hover:text-ga-green transition-colors" href="proteccion-datos.html">Protección de Datos</a><a class="hover:text-ga-green transition-colors" href="politica-privacidad.html">Política de Privacidad</a><a class="hover:text-ga-green transition-colors" href="cookies.html">Cookies</a></div></div>
-</div>
-</footer>
-<a aria-label="Contactar con Green Axis por WhatsApp" class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-[60] w-14 h-14 rounded-full bg-ga-green text-ga-black flex items-center justify-center neon-glow border border-ga-green/60 hover:scale-105 transition-transform duration-300" data-ga-floating-wa="" href="https://wa.me/34633577208?text=Hola%2C%20necesitaba%20informaci%C3%B3n%20acerca%20de%20los%20servicios%20para%20hosteler%C3%ADa." rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="w-7 h-7" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.601 2.326a7.85 7.85 0 0 0-6.859 11.71L5.5 18.5l4.59-1.205a7.85 7.85 0 0 0 3.51.832h.003a7.85 7.85 0 1 0-.002-15.7zm4.565 11.131c-.188.528-1.104 1.009-1.524 1.077-.39.064-.88.091-1.42-.082-.327-.105-.747-.244-1.29-.477-2.271-.981-3.75-3.268-3.865-3.422-.115-.154-.922-1.228-.922-2.344 0-1.115.584-1.664.791-1.892.207-.228.45-.286.601-.286.151 0 .301.001.433.007.139.007.325-.053.508.388.188.454.64 1.57.696 1.683.057.113.094.247.019.401-.075.154-.113.247-.226.379-.113.132-.238.295-.339.396-.113.113-.23.235-.098.462.132.228.587.967 1.26 1.566.865.771 1.594 1.009 1.822 1.122.228.113.36.094.492-.056.132-.151.566-.659.717-.886.151-.228.301-.189.508-.113.207.075 1.312.618 1.537.73.226.113.377.169.433.264.057.094.057.546-.131 1.074z"></path></svg></a>
-<script>
+<link rel="stylesheet" href="assets/ga-261225.css">
+</head>
+
+<body id="top" class="bg-ga-black text-white antialiased overflow-x-hidden">
+
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header bg-ga-black/80 border-b border-ga-border/50">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="flex items-center justify-between h-20">
+
+                <a href="index.html" class="flex items-center gap-3 group" aria-label="Volver a inicio">
+
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="neon-shadow transition-transform duration-300 group-hover:scale-110">
+
+                        <line x1="8" y1="8" x2="32" y2="32" stroke="#0df280" stroke-width="4" stroke-linecap="round"></line>
+
+                        <line x1="32" y1="8" x2="8" y2="32" stroke="#0df280" stroke-width="4" stroke-linecap="round" opacity="0.6"></line>
+
+                    </svg>
+
+                    <span class="font-space text-xl font-bold tracking-tight"><span class="text-white">GREEN</span><span class="text-ga-green">AXIS</span></span>
+
+                </a>
+
+                <a href="tel:+34633577208" class="hidden sm:flex items-center gap-2 bg-ga-green text-ga-black px-6 py-3 rounded-lg font-semibold text-sm transition-all duration-300 hover:bg-opacity-90 hover:scale-105 neon-glow">
+
+                    <span class="material-symbols-outlined text-lg">phone</span><span>Urgencias / Presupuesto</span>
+
+                </a>
+
+                <a href="tel:+34633577208" class="sm:hidden flex items-center justify-center w-12 h-12 bg-ga-green text-ga-black rounded-lg" aria-label="Llamar">
+
+                    <span class="material-symbols-outlined">phone</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <main>
+
+        <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+
+            <div class="absolute inset-0 gradient-radial"></div>
+
+            <div class="absolute inset-0 opacity-5" style="background-image: radial-gradient(circle at 1px 1px, #0df280 1px, transparent 0); background-size: 50px 50px;"></div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 scroll-reveal">Que una inspección de Sanidad o una avería no paren tu cocina.</h1>
+
+                <h2 class="text-lg sm:text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto mb-10 leading-relaxed scroll-reveal" style="transition-delay: 0.08s;">Tu negocio limpio, seguro y en regla con una sola llamada. Limpiezas industriales certificadas, desatascos urgentes y mantenimiento técnico en horarios de cierre para no interrumpir tu facturación.</h2>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center scroll-reveal" style="transition-delay: 0.16s;">
+
+                    <a href="https://wa.me/34633577208?text=Hola%2C%20necesitaba%20informaci%C3%B3n%20acerca%20de%20los%20servicios%20para%20hosteler%C3%ADa." target="_blank" rel="noopener noreferrer" class="group flex items-center gap-2 bg-ga-green text-ga-black px-8 py-4 rounded-lg font-semibold text-base transition-all duration-300 hover:bg-opacity-90 hover:scale-105 neon-glow"><span>Urgencias y Limpieza Certificada</span></a>
+
+                    <a href="#servicios" class="flex items-center gap-2 border-2 border-ga-green text-ga-green px-8 py-4 rounded-lg font-semibold text-base transition-all duration-300 hover:bg-ga-green hover:text-ga-black"><span>Descubrir soluciones para locales</span></a>
+
+                </div>
+
+            </div>
+
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"><i data-lucide="chevron-down" class="w-6 h-6 text-ga-green opacity-60"></i></div>
+
+        </section>
+
+
+
+        <section id="servicios" class="py-20 sm:py-28 relative">
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-10 mb-14 sm:mb-16">
+
+                <div class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc/80 p-5 sm:p-6">
+
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 sm:gap-5">
+
+                        <div>
+
+                            <p class="font-space text-lg sm:text-xl font-semibold text-white">Pre-diagnóstico en 60 segundos</p>
+
+                            <p class="text-sm sm:text-base text-gray-400">Elige tu incidencia y te damos una respuesta inmediata sin cortar servicio.</p>
+
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full lg:w-auto">
+
+                            <a href="https://wa.me/34633577208?text=Hola%2C%20tengo%20urgencia%20en%20mi%20local%20de%20hosteler%C3%ADa." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-lg border border-ga-green/40 bg-ga-green/15 text-ga-green px-4 py-3 text-sm font-semibold transition-all duration-300 hover:bg-ga-green hover:text-ga-black">Urgencia cocina</a>
+
+                            <a href="https://wa.me/34633577208?text=Hola%2C%20necesito%20limpieza%20certificada%20de%20campana%20y%20extracci%C3%B3n." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-lg border border-ga-green/40 bg-ga-green/15 text-ga-green px-4 py-3 text-sm font-semibold transition-all duration-300 hover:bg-ga-green hover:text-ga-black">Limpieza certificada</a>
+
+                            <a href="https://wa.me/34633577208?text=Hola%2C%20quiero%20revisar%20licencias%20y%20proyecto%20de%20mi%20local." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-lg border border-ga-green/40 bg-ga-green/15 text-ga-green px-4 py-3 text-sm font-semibold transition-all duration-300 hover:bg-ga-green hover:text-ga-black">Licencias y proyecto</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="scroll-reveal grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4 mt-4" style="transition-delay:0.06s;">
+
+                    <div class="rounded-xl border border-ga-border bg-ga-zinc px-4 py-4 text-center"><p class="text-xs uppercase tracking-wide text-gray-500 mb-1">Limpieza extracción</p><p class="font-space text-lg font-bold text-white">Desde 290 €</p><p class="text-xs text-gray-400 mt-1">Campana, filtros y tramos críticos</p></div>
+
+                    <div class="rounded-xl border border-ga-border bg-ga-zinc px-4 py-4 text-center"><p class="text-xs uppercase tracking-wide text-gray-500 mb-1">Desatasco urgente</p><p class="font-space text-lg font-bold text-white">Desde 180 €</p><p class="text-xs text-gray-400 mt-1">Intervención rápida 24h</p></div>
+
+                    <div class="rounded-xl border border-ga-border bg-ga-zinc px-4 py-4 text-center"><p class="text-xs uppercase tracking-wide text-gray-500 mb-1">Proyecto y licencias</p><p class="font-space text-lg font-bold text-white">Desde 490 €</p><p class="text-xs text-gray-400 mt-1">Documentación técnica y legalización</p></div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center mb-14 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Los 6 pilares para una hostelería <span class="text-ga-green">segura y rentable</span></h2></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+
+                    <article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow md:col-span-2 lg:col-span-2 lg:row-span-2 min-h-[280px] md:min-h-[420px] scroll-reveal">
+
+                        <video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/hero-installaciones.jpg"><source data-src="assets/video/limpieza-261225.mp4" type="video/mp4"></video>
+
+                        <div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div>
+
+                        <div class="relative z-10 h-full flex flex-col justify-end p-6 sm:p-8 items-center text-center md:items-start md:text-left"><div class="w-14 h-14 rounded-xl bg-ga-green/20 border border-ga-green/30 flex items-center justify-center mb-4"><i data-lucide="wind" class="w-7 h-7 text-ga-green"></i></div><h3 class="text-2xl sm:text-3xl font-bold mb-2">Campanas y Extracción</h3><p class="text-gray-300 max-w-2xl">Limpieza integral y desengrase de campanas, conductos y motores. Imprescindible para pasar inspecciones de Sanidad y exigencias del Seguro.</p></div>
+
+                    </article>
+
+                    <article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.08s;"><video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/hero-installaciones.jpg"><source data-src="assets/video/ingenieria-261225.mp4" type="video/mp4"></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><div class="w-12 h-12 rounded-xl bg-ga-green/20 border border-ga-green/30 flex items-center justify-center mb-3"><i data-lucide="file-check" class="w-6 h-6 text-ga-green"></i></div><h3 class="text-xl font-bold mb-1">Certificación de Estanqueidad</h3><p class="text-gray-300 text-sm">Realizamos ensayos con humo controlado e inspección completa para certificar que tu salida de humos cumple toda la normativa vigente.</p></div></article>
+
+                    <article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.16s;"><video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/limpieza-industrial.jpg"><source data-src="assets/video/limpieza-261225.mp4" type="video/mp4"></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><div class="w-12 h-12 rounded-xl bg-ga-green/20 border border-ga-green/30 flex items-center justify-center mb-3"><i data-lucide="test-tubes" class="w-6 h-6 text-ga-green"></i></div><h3 class="text-xl font-bold mb-1">Separadores de Grasas</h3><p class="text-gray-300 text-sm">Vaciado, limpieza a presión y revisión periódica de separadores. Evitamos los malos olores en la sala y atascos críticos en tu cocina.</p></div></article>
+
+                    <article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.24s;"><video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/desatascos.jpg"><source data-src="assets/video/desatascos-261225.mp4" type="video/mp4"></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><div class="w-12 h-12 rounded-xl bg-ga-green/20 border border-ga-green/30 flex items-center justify-center mb-3"><i data-lucide="clock" class="w-6 h-6 text-ga-green"></i></div><h3 class="text-xl font-bold mb-1">Desatascos Urgentes 24h</h3><p class="text-gray-300 text-sm">Resolución inmediata de atascos en cocinas, baños de clientes y arquetas. Incluimos inspección por cámara para evitar que se repita.</p></div></article>
+
+                    <article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.32s;"><video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/hero-installaciones.jpg"><source data-src="assets/video/ingenieria-261225.mp4" type="video/mp4"></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><div class="w-12 h-12 rounded-xl bg-ga-green/20 border border-ga-green/30 flex items-center justify-center mb-3"><i data-lucide="layout-dashboard" class="w-6 h-6 text-ga-green"></i></div><h3 class="text-xl font-bold mb-1">Proyectos y Licencias</h3><p class="text-gray-300 text-sm">Legalización de instalaciones y documentación técnica necesaria para nuevas aperturas, cambios de titularidad o grandes reformas.</p></div></article>
+
+                    <article class="bento-card video-card relative overflow-hidden rounded-2xl border border-ga-border/50 neon-border-glow min-h-[280px] scroll-reveal" style="transition-delay: 0.40s;"><video loop muted playsinline preload="none" class="absolute inset-0 w-full h-full object-cover video-bg" poster="assets/img/reformas-obra.jpg"><source data-src="assets/video/reformas-261225.mp4" type="video/mp4"></video><div class="video-overlay absolute inset-0 bg-black/70 transition-all duration-500"></div><div class="relative z-10 h-full flex flex-col justify-end p-6 items-center text-center md:items-start md:text-left"><div class="w-12 h-12 rounded-xl bg-ga-green/20 border border-ga-green/30 flex items-center justify-center mb-3"><i data-lucide="hammer" class="w-6 h-6 text-ga-green"></i></div><h3 class="text-xl font-bold mb-1">Reformas y Equipamiento</h3><p class="text-gray-300 text-sm">Mejoramos los flujos de trabajo en cocina y la imagen comercial de tu local. Suministro de mobiliario a medida e iluminación.</p></div></article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="py-20 sm:py-24 bg-ga-zinc/30"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-10 sm:mb-12 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">El respaldo técnico para operar sin paradas ni sorpresas.</h2><p class="text-gray-400 text-lg max-w-3xl mx-auto">Combinamos ingeniería, limpieza técnica y cumplimiento normativo para que tu local facture tranquilo y supere inspecciones sin estrés.</p></div><div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6"><a href="https://mf3.es/proyectos/" target="_blank" rel="noopener noreferrer" class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" aria-label="Mediterranean Fusion" title="Mediterranean Fusion">
+
+                        <picture class="w-full h-full flex items-center justify-center">
+
+                            <source srcset="assets/icons/partners/mediterranean-fusion.webp" type="image/webp">
+
+                            <img src="assets/icons/partners/mediterranean-fusion.png" alt="Mediterranean Fusion" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" loading="lazy" decoding="async">
+
+                        </picture>
+
+                    </a><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.05s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/green-oil.webp" type="image/webp"><img src="assets/icons/partners/green-oil.png" alt="Green Oil" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" loading="lazy" decoding="async"></picture></div><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.1s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/green-path.webp" type="image/webp"><img src="assets/icons/partners/green-path.png" alt="Green Path" class="max-h-[86px] sm:max-h-[96px] lg:max-h-[104px] w-auto max-w-[92%] object-contain object-center" loading="lazy" decoding="async"></picture></div><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.15s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/oenergy.webp" type="image/webp"><img src="assets/icons/partners/oenergy.png" alt="Oenergy" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" loading="lazy" decoding="async"></picture></div><div class="scroll-reveal rounded-2xl border border-transparent bg-transparent p-5 sm:p-6 min-h-[140px] flex items-center justify-center transition-all duration-300 hover:border-ga-green/50 hover:shadow-[0_0_24px_rgba(13,242,128,0.16)]" style="transition-delay:0.2s;"><picture class="w-full h-full flex items-center justify-center"><source srcset="assets/icons/partners/ecosystem-xxi.webp" type="image/webp"><img src="assets/icons/partners/ecosystem-xxi.png" alt="Eco System XXI" class="max-h-[82px] sm:max-h-[92px] lg:max-h-[98px] w-auto max-w-[92%] object-contain object-center" loading="lazy" decoding="async"></picture></div></div></div></section>
+
+
+
+        <section class="py-20 sm:py-24"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12 sm:mb-14 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold">Cero fricción. Solucionamos sin frenar tu caja.</h2></div><div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6"><article class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc p-7 sm:p-8 text-center md:text-left"><div class="w-14 h-14 rounded-xl bg-ga-green/15 border border-ga-green/30 flex items-center justify-center mx-auto md:mx-0 mb-5"><i data-lucide="phone-call" class="w-7 h-7 text-ga-green"></i></div><h3 class="font-space text-xl font-bold mb-3">1. Aviso y priorización</h3><p class="text-gray-300 leading-relaxed">Clasificamos urgencia, riesgo sanitario y riesgo de cierre. En minutos activamos el equipo adecuado para tu cocina o sala.</p></article><article class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc p-7 sm:p-8 text-center md:text-left" style="transition-delay:0.08s;"><div class="w-14 h-14 rounded-xl bg-ga-green/15 border border-ga-green/30 flex items-center justify-center mx-auto md:mx-0 mb-5"><i data-lucide="wrench" class="w-7 h-7 text-ga-green"></i></div><h3 class="font-space text-xl font-bold mb-3">2. Intervención en cierre</h3><p class="text-gray-300 leading-relaxed">Ejecutamos limpiezas técnicas, desatascos o ajustes de instalaciones en horario de cierre para no cortar servicio al cliente.</p></article><article class="scroll-reveal rounded-2xl border border-ga-border bg-ga-zinc p-7 sm:p-8 text-center md:text-left" style="transition-delay:0.16s;"><div class="w-14 h-14 rounded-xl bg-ga-green/15 border border-ga-green/30 flex items-center justify-center mx-auto md:mx-0 mb-5"><i data-lucide="file-check" class="w-7 h-7 text-ga-green"></i></div><h3 class="font-space text-xl font-bold mb-3">3. Certificado e informe</h3><p class="text-gray-300 leading-relaxed">Recibes certificado higiénico-sanitario y reporte fotográfico para inspecciones, seguros y control interno del local.</p></article></div><div class="mt-10 text-center scroll-reveal"><a href="https://wa.me/34633577208?text=Hola%2C%20necesitaba%20informaci%C3%B3n%20acerca%20de%20los%20servicios%20para%20hosteler%C3%ADa." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-ga-green text-ga-black px-7 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 neon-glow"><i data-lucide="phone" class="w-5 h-5"></i><span>Urgencias y Limpieza Certificada</span></a></div></div></section>
+
+
+
+        <section id="informe" class="py-20 sm:py-28"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Documentación oficial para proteger tu negocio.</h2><p class="text-gray-300 text-lg max-w-4xl mx-auto leading-relaxed">Tras cada limpieza técnica o intervención, te entregamos el Certificado Higiénico-Sanitario y un informe fotográfico del antes y el después. Estarás siempre blindado ante inspecciones de Sanidad y peritajes de tu compañía de seguros.</p></div><div class="comparison-container touch-none scroll-reveal" id="comparisonSlider" role="slider" aria-label="Comparación antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"><div class="comparison-image before" style="background-image: url('assets/img/antes.jpg');"><span class="absolute top-4 left-4 bg-black/75 text-white px-4 py-2 rounded-lg font-semibold text-sm">Antes</span></div><div class="comparison-image after" id="afterImage" style="background-image: url('assets/img/despues.jpg');"><span class="absolute top-4 right-4 bg-ga-green text-ga-black px-4 py-2 rounded-lg font-semibold text-sm">Después</span></div><div class="slider-handle" id="sliderHandle"><div class="slider-button"><i data-lucide="move-horizontal" class="w-6 h-6"></i></div></div></div><p class="mt-8 text-center text-gray-500 text-sm">Arrastra la barra para comparar • Fotografías documentales de intervención real</p></div></section>
+
+
+
+        <section id="faq" class="py-20 sm:py-28 bg-ga-zinc/30"><div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-10 sm:mb-12 scroll-reveal"><h2 class="text-3xl sm:text-4xl md:text-5xl font-bold">Preguntas frecuentes del hostelero</h2></div><div class="space-y-4"><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿Podéis hacer las limpiezas o mantenimiento sin cerrar el restaurante?</span><i data-lucide="chevron-down" class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Por supuesto. Entendemos que tu local no puede parar. Programamos las intervenciones técnicas y las limpiezas de extracción en tus horarios de cierre o de madrugada para que al día siguiente todo funcione al 100%.</p></details><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300" style="transition-delay:0.08s;"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿También os encargáis de la limpieza exterior del local?</span><i data-lucide="chevron-down" class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Sí. Realizamos limpieza a presión y desinfección de toldos, terrazas, fachadas y suelos exteriores para que la primera impresión de tu cliente sea impecable.</p></details><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300" style="transition-delay:0.16s;"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿Ofrecéis el servicio de recogida de aceite usado?</span><i data-lucide="chevron-down" class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Sí, dentro de nuestro plan integral para hostelería gestionamos la recogida de aceite usado, facilitándote el cumplimiento medioambiental sin tener que llamar a otra empresa extra.</p></details><details class="scroll-reveal group rounded-2xl border border-ga-border bg-ga-zinc p-5 sm:p-6 open:border-ga-green/40 transition-colors duration-300" style="transition-delay:0.24s;"><summary class="list-none flex items-center justify-between cursor-pointer font-space text-base sm:text-lg font-semibold text-white"><span>¿Me podéis ayudar a bajar la factura de la luz?</span><i data-lucide="chevron-down" class="w-5 h-5 text-ga-green transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-4 text-gray-300 leading-relaxed">Sí. Hacemos estudios de eficiencia energética del local, comparativas de facturas y ejecutamos mejoras en climatización e iluminación para reducir tus gastos fijos mensuales.</p></details></div></div></section>
+
+    </main>
+
+
+
+    <footer class="bg-ga-black border-t border-ga-border/50 py-16">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12 text-center md:text-left">
+
+                <div class="lg:col-span-1">
+
+                    <a href="index.html" class="flex items-center justify-center md:justify-start gap-3 mb-4" aria-label="Volver a inicio"><svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="neon-shadow"><line x1="8" y1="8" x2="32" y2="32" stroke="#0df280" stroke-width="4" stroke-linecap="round"></line><line x1="32" y1="8" x2="8" y2="32" stroke="#0df280" stroke-width="4" stroke-linecap="round" opacity="0.6"></line></svg><span class="font-space text-lg font-bold"><span class="text-white">GREEN</span><span class="text-ga-green">AXIS</span></span></a>
+
+                    <p class="text-gray-400 text-sm mb-4">Ingeniería, instalaciones y servicios técnicos integrales en Valladolid y provincia.</p>
+
+                    <div class="flex justify-center md:justify-start gap-4"><a href="#" class="w-10 h-10 rounded-lg bg-ga-zinc flex items-center justify-center text-gray-400 hover:text-ga-green hover:bg-ga-zinc/80 transition-all" aria-label="LinkedIn"><i data-lucide="linkedin" class="w-5 h-5"></i></a><a href="#" class="w-10 h-10 rounded-lg bg-ga-zinc flex items-center justify-center text-gray-400 hover:text-ga-green hover:bg-ga-zinc/80 transition-all" aria-label="Instagram"><i data-lucide="instagram" class="w-5 h-5"></i></a></div>
+
+                </div>
+
+                <div><h3 class="font-space font-semibold text-white mb-4">Servicios</h3><ul class="space-y-2 text-sm text-gray-400"><li><a href="#servicios" class="hover:text-ga-green transition-colors">Campanas y Extracción</a></li><li><a href="#servicios" class="hover:text-ga-green transition-colors">Certificación de Estanqueidad</a></li><li><a href="#servicios" class="hover:text-ga-green transition-colors">Separadores de Grasas</a></li><li><a href="#servicios" class="hover:text-ga-green transition-colors">Desatascos Urgentes 24h</a></li><li><a href="#servicios" class="hover:text-ga-green transition-colors">Proyectos y Licencias</a></li><li><a href="#servicios" class="hover:text-ga-green transition-colors">Reformas y Equipamiento</a></li></ul></div>
+
+                <div><h3 class="font-space font-semibold text-white mb-4">Sectores</h3><ul class="space-y-2 text-sm text-gray-400"><li><a href="comunidades.html" class="hover:text-ga-green transition-colors">Comunidades</a></li><li><a href="unifamiliares.html" class="hover:text-ga-green transition-colors">Viviendas Unifamiliares</a></li><li><a href="hosteleria.html" class="hover:text-ga-green transition-colors">Hostelería y Retail</a></li><li><a href="industria.html" class="hover:text-ga-green transition-colors">Industria</a></li></ul></div>
+
+                <div><h3 class="font-space font-semibold text-white mb-4">Contacto</h3><ul class="space-y-3 text-sm text-gray-400"><li class="flex items-start justify-center md:justify-start gap-3 text-left"><i data-lucide="map-pin" class="w-5 h-5 text-ga-green flex-shrink-0 mt-0.5"></i><span>Plaza Marti y Monso nº1 Bajo<br>47001 Valladolid</span></li><li class="flex items-center justify-center md:justify-start gap-3"><i data-lucide="phone" class="w-5 h-5 text-ga-green flex-shrink-0"></i><a href="tel:+34633577208" class="hover:text-ga-green transition-colors">633 577 208</a></li><li class="flex items-center justify-center md:justify-start gap-3"><i data-lucide="mail" class="w-5 h-5 text-ga-green flex-shrink-0"></i><a href="mailto:hosteleria@greenaxis.es" class="hover:text-ga-green transition-colors">hosteleria@greenaxis.es</a></li></ul></div>
+
+            </div>
+
+            <div class="border-t border-ga-border/50 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="text-gray-500 text-xs">© 2026 <span class="text-white">GREEN</span><span class="text-ga-green">AXIS</span>. Todos los derechos reservados.</p><div class="flex gap-6 text-xs text-gray-500"><a href="proteccion-datos.html" class="hover:text-ga-green transition-colors">Protección de Datos</a><a href="politica-privacidad.html" class="hover:text-ga-green transition-colors">Política de Privacidad</a><a href="cookies.html" class="hover:text-ga-green transition-colors">Cookies</a></div></div>
+
+        </div>
+
+    </footer>
+
+
+
+    <a href="https://wa.me/34633577208?text=Hola%2C%20necesitaba%20informaci%C3%B3n%20acerca%20de%20los%20servicios%20para%20hosteler%C3%ADa." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-[60] w-14 h-14 rounded-full bg-ga-green text-ga-black flex items-center justify-center neon-glow border border-ga-green/60 hover:scale-105 transition-transform duration-300"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326a7.85 7.85 0 0 0-6.859 11.71L5.5 18.5l4.59-1.205a7.85 7.85 0 0 0 3.51.832h.003a7.85 7.85 0 1 0-.002-15.7zm4.565 11.131c-.188.528-1.104 1.009-1.524 1.077-.39.064-.88.091-1.42-.082-.327-.105-.747-.244-1.29-.477-2.271-.981-3.75-3.268-3.865-3.422-.115-.154-.922-1.228-.922-2.344 0-1.115.584-1.664.791-1.892.207-.228.45-.286.601-.286.151 0 .301.001.433.007.139.007.325-.053.508.388.188.454.64 1.57.696 1.683.057.113.094.247.019.401-.075.154-.113.247-.226.379-.113.132-.238.295-.339.396-.113.113-.23.235-.098.462.132.228.587.967 1.26 1.566.865.771 1.594 1.009 1.822 1.122.228.113.36.094.492-.056.132-.151.566-.659.717-.886.151-.228.301-.189.508-.113.207.075 1.312.618 1.537.73.226.113.377.169.433.264.057.094.057.546-.131 1.074z"></path></svg></a>
+
+
+
+    <script>
+
         lucide.createIcons();
+
         const observer = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add("revealed"); }); }, { threshold: 0.1 });
+
         document.querySelectorAll(".scroll-reveal").forEach((el) => observer.observe(el));
+
         const isTouchDevice = window.matchMedia("(pointer: coarse)").matches || window.matchMedia("(hover: none)").matches;
+
         document.querySelectorAll(".video-card").forEach((card) => {
+
             const video = card.querySelector(".video-bg");
+
             let sourcesLoaded = false;
             const loadVideoSources = () => {
                 if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || sourcesLoaded) return;
@@ -143,17 +438,83 @@
                 sourcesLoaded = true;
             };
             if (!video) return;
+
             
+
             video.pause();
+
             if (isTouchDevice) {
+
                 const videoObserver = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting && entry.intersectionRatio >= 0.35) { if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { loadVideoSources(); video.play().catch(() => {}); }; } else { video.pause(); } }); }, { threshold: 0.35 });
+
                 videoObserver.observe(card);
+
             } else {
+
                 card.addEventListener("mouseenter", () => { if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { loadVideoSources(); video.play().catch(() => {}); }; });
+
                 card.addEventListener("mouseleave", () => { video.pause(); });
+
             }
+
         });
-        </script>
-<script defer="" src="assets/visual.js"></script>
-<script defer="" src="assets/comparador.js"></script></body>
+
+        const header = document.querySelector("header");
+
+        window.addEventListener("scroll", () => { if (window.scrollY > 100) header.classList.add("bg-ga-black/95"); else header.classList.remove("bg-ga-black/95"); });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => { anchor.addEventListener("click", function (e) { e.preventDefault(); const href = this.getAttribute("href"); if (href === "#" || href === "#top") { window.scrollTo({ behavior: "smooth", top: 0 }); return; } const target = document.querySelector(href); if (target) target.scrollIntoView({ behavior: "smooth", block: "start" }); }); });
+
+        const slider = document.getElementById("comparisonSlider");
+
+        const beforeImage = slider.querySelector(".comparison-image.before");
+
+        const afterImage = document.getElementById("afterImage");
+
+        const handle = document.getElementById("sliderHandle");
+
+        const sliderPairs = [{ before: "assets/img/antes.jpg", after: "assets/img/despues.jpg" }, { before: "assets/img/limpieza-industrial.jpg", after: "assets/img/hero-installaciones.jpg" }, { before: "assets/img/reformas-obra.jpg", after: "assets/img/desatascos.jpg" }];
+
+        let pairIndex = 0; let currentPosition = 50; let isDragging = false; let autoplayActive = true; let resumeTimer; const autoplayDuration = 5000;
+
+        function applySliderPair(index) { beforeImage.style.backgroundImage = `url('${sliderPairs[index].before}')`; afterImage.style.backgroundImage = `url('${sliderPairs[index].after}')`; }
+
+        function updateSlider(x) { const rect = slider.getBoundingClientRect(); let percentage = ((x - rect.left) / rect.width) * 100; percentage = Math.max(0, Math.min(100, percentage)); afterImage.style.clipPath = `inset(0 ${100 - percentage}% 0 0)`; handle.style.left = `${percentage}%`; slider.setAttribute("aria-valuenow", Math.round(percentage)); currentPosition = percentage; }
+
+        function pauseAutoplayTemporarily() { autoplayActive = false; clearTimeout(resumeTimer); resumeTimer = setTimeout(() => { autoplayActive = true; }, 2000); }
+
+        applySliderPair(pairIndex);
+
+        handle.addEventListener("mousedown", () => { isDragging = true; pauseAutoplayTemporarily(); });
+
+        document.addEventListener("mouseup", () => { isDragging = false; });
+
+        document.addEventListener("mousemove", (e) => { if (isDragging) updateSlider(e.clientX); });
+
+        handle.addEventListener("touchstart", () => { isDragging = true; pauseAutoplayTemporarily(); }, { passive: true });
+
+        document.addEventListener("touchend", () => { isDragging = false; });
+
+        document.addEventListener("touchmove", (e) => { if (isDragging) updateSlider(e.touches[0].clientX); }, { passive: true });
+
+        slider.addEventListener("click", (e) => { updateSlider(e.clientX); pauseAutoplayTemporarily(); });
+
+        slider.addEventListener("keydown", (e) => { const step = 5; if (e.key === "ArrowRight") currentPosition = Math.min(100, currentPosition + step); else if (e.key === "ArrowLeft") currentPosition = Math.max(0, currentPosition - step); else return; afterImage.style.clipPath = `inset(0 ${100 - currentPosition}% 0 0)`; handle.style.left = `${currentPosition}%`; slider.setAttribute("aria-valuenow", Math.round(currentPosition)); pauseAutoplayTemporarily(); e.preventDefault(); });
+
+        let lastFrameTime = performance.now();
+
+        const sliderMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+let sliderIsVisible = false;
+const sliderVisibilityObserver = new IntersectionObserver((entries) => { entries.forEach((entry) => { sliderIsVisible = entry.isIntersecting; }); });
+sliderVisibilityObserver.observe(slider);
+
+function autoplayLoop(now) { const delta = now - lastFrameTime; lastFrameTime = now; if (autoplayActive && !isDragging && sliderIsVisible && !sliderMotionQuery.matches) { currentPosition += (delta / autoplayDuration) * 100; if (currentPosition >= 100) { pairIndex = (pairIndex + 1) % sliderPairs.length; applySliderPair(pairIndex); currentPosition = 0; } afterImage.style.clipPath = `inset(0 ${100 - currentPosition}% 0 0)`; handle.style.left = `${currentPosition}%`; slider.setAttribute("aria-valuenow", Math.round(currentPosition)); } requestAnimationFrame(autoplayLoop); }
+
+        requestAnimationFrame(autoplayLoop);
+
+    </script>
+
+</body>
+
 </html>
+
